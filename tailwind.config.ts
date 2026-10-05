@@ -9,28 +9,32 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#050816",
-        panel: "#0b1224",
-        cyanGlow: "#19d5ff",
-        blueCore: "#1558ff",
-        mint: "#54f5b6",
-        gold: "#f6c177"
+        primary: "#19CFFC",
+        cyanGlow: "#19CFFC",
+        ink: "#0F172A",
+        panel: "#FFFFFF",
+        slateDark: "#0F172A",
+        slateMuted: "#475569",
+        bgLight: "#FFFFFF",
+        bgSecondary: "#F8FAFC",
+        borderLight: "#E2E8F0"
       },
       fontFamily: {
         sans: ["Inter", "ui-sans-serif", "system-ui", "Segoe UI", "Arial", "sans-serif"]
       },
       boxShadow: {
-        glow: "0 0 42px rgba(25, 213, 255, 0.22)",
-        "soft-blue": "0 24px 80px rgba(21, 88, 255, 0.22)"
+        glow: "0 4px 24px -2px rgba(25, 207, 252, 0.35)",
+        card: "0 10px 30px -10px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02)",
+        "card-hover": "0 20px 40px -15px rgba(25, 207, 252, 0.2), 0 8px 16px -4px rgba(15, 23, 42, 0.06)"
       },
       backgroundImage: {
         "premium-radial":
-          "radial-gradient(circle at 20% 10%, rgba(25, 213, 255, 0.17), transparent 32%), radial-gradient(circle at 80% 20%, rgba(84, 245, 182, 0.08), transparent 28%), linear-gradient(135deg, #050816 0%, #081126 46%, #02040d 100%)"
+          "radial-gradient(circle at 15% 10%, rgba(25, 207, 252, 0.08), transparent 35%), radial-gradient(circle at 85% 20%, rgba(25, 207, 252, 0.05), transparent 30%), linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)"
       },
       keyframes: {
         float: {
           "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-14px)" }
+          "50%": { transform: "translateY(-10px)" }
         },
         shimmer: {
           "0%": { backgroundPosition: "-200% 0" },

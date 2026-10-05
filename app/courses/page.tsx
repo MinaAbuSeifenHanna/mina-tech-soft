@@ -12,48 +12,48 @@ export const metadata: Metadata = {
 export default function CoursesPage() {
   return (
     <>
-      <section className="bg-premium-radial pt-36">
-        <div className="container-shell pb-20 text-center">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.24em] text-cyanGlow">Courses & Training</p>
-          <h1 className="mx-auto max-w-4xl text-balance text-4xl font-semibold text-white md:text-7xl">
+      <section className="bg-premium-radial pt-28 pb-16 md:pt-36 md:pb-20 border-b border-slate-200/60 text-center">
+        <div className="container-shell">
+          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[#19CFFC]">Courses & Training</p>
+          <h1 className="mx-auto max-w-4xl text-balance text-4xl font-extrabold text-slate-900 md:text-6xl">
             Practical training for students who want to build
           </h1>
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-9 text-slate-300">
+          <p className="mx-auto mt-4 max-w-2xl text-base sm:text-lg leading-relaxed text-slate-600">
             Diplomas, courses, internships, mentorship, code reviews, and student projects that turn learning into proof.
           </p>
         </div>
       </section>
 
-      <Section>
+      <Section className="bg-white">
         <div className="container-shell">
           <SectionHeader eyebrow="Programs" title="Choose your learning path" />
           <div className="grid gap-6 md:grid-cols-2">
             {courses.map((course) => (
-              <article key={course.title} className="gradient-border glass rounded-3xl p-7">
-                <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-                  <h2 className="text-2xl font-semibold text-white">{course.title}</h2>
-                  <span className="rounded-full bg-cyanGlow px-3 py-1 text-xs font-bold text-ink">{course.duration}</span>
+              <article key={course.title} className="rounded-3xl border border-slate-200 bg-white p-7 shadow-card">
+                <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                  <h2 className="text-2xl font-extrabold text-slate-900">{course.title}</h2>
+                  <span className="rounded-full bg-[#19CFFC] px-3 py-1 text-xs font-bold text-slate-950">{course.duration}</span>
                 </div>
-                <p className="text-sm font-semibold text-cyanGlow">{course.level}</p>
+                <p className="text-sm font-bold text-[#19CFFC]">{course.level}</p>
                 <div className="mt-6">
-                  <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-slate-400">Topics covered</h3>
-                  <div className="flex flex-wrap gap-2">
+                  <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">Topics covered</h3>
+                  <div className="flex flex-wrap gap-1.5">
                     {course.topics.map((topic) => (
-                      <span key={topic} className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300">
+                      <span key={topic} className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700">
                         {topic}
                       </span>
                     ))}
                   </div>
                 </div>
                 <div className="mt-6">
-                  <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-slate-400">Learning outcomes</h3>
-                  <ul className="grid gap-2 text-sm text-slate-300">
+                  <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">Learning outcomes</h3>
+                  <ul className="grid gap-1.5 text-sm font-semibold text-slate-700">
                     {course.outcomes.map((outcome) => (
                       <li key={outcome}>+ {outcome}</li>
                     ))}
                   </ul>
                 </div>
-                <div className="mt-7">
+                <div className="mt-7 pt-4 border-t border-slate-100">
                   <ButtonLink href="/contact">Apply now</ButtonLink>
                 </div>
               </article>
@@ -62,15 +62,15 @@ export default function CoursesPage() {
         </div>
       </Section>
 
-      <Section className="bg-white/[0.025]">
+      <Section className="bg-slate-50 border-y border-slate-200/60">
         <div className="container-shell">
           <SectionHeader eyebrow="Student Journey" title="From fundamentals to real projects" />
           <div className="grid gap-4 md:grid-cols-5">
             {["Assess", "Learn", "Practice", "Review", "Launch"].map((step, index) => (
-              <div key={step} className="glass rounded-3xl p-5">
-                <span className="text-sm font-semibold text-cyanGlow">0{index + 1}</span>
-                <h3 className="mt-4 text-lg font-semibold text-white">{step}</h3>
-                <p className="mt-3 text-sm leading-6 text-slate-400">
+              <div key={step} className="rounded-3xl border border-slate-200 bg-white p-5 shadow-card">
+                <span className="text-xs font-extrabold text-[#19CFFC]">0{index + 1}</span>
+                <h3 className="mt-3 text-lg font-extrabold text-slate-900">{step}</h3>
+                <p className="mt-2 text-xs leading-5 text-slate-600">
                   {index === 0 && "Set level and choose the right learning path."}
                   {index === 1 && "Build the technical foundation with guided sessions."}
                   {index === 2 && "Create features, tasks, and mini projects."}
@@ -78,46 +78,6 @@ export default function CoursesPage() {
                   {index === 4 && "Present final projects and portfolio outcomes."}
                 </p>
               </div>
-            ))}
-          </div>
-        </div>
-      </Section>
-
-      <Section>
-        <div className="container-shell grid gap-6 lg:grid-cols-3">
-          {["Certificates", "Student Projects", "Internship Program"].map((title) => (
-            <article key={title} className="glass rounded-3xl p-7">
-              <h2 className="text-2xl font-semibold text-white">{title}</h2>
-              <p className="mt-4 text-sm leading-7 text-slate-400">
-                {title === "Certificates" && "Certificates recognize completed work, attendance, and practical project delivery."}
-                {title === "Student Projects" && "Students build real portfolio pieces such as apps, dashboards, APIs, and landing pages."}
-                {title === "Internship Program" && "The internship simulates team delivery with task ownership, reviews, and professional habits."}
-              </p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section className="bg-white/[0.025]">
-        <div className="container-shell">
-          <SectionHeader eyebrow="Testimonials" title="What learners say" />
-          <TestimonialsSlider />
-        </div>
-      </Section>
-
-      <Section>
-        <div className="container-shell">
-          <SectionHeader eyebrow="FAQ" title="Training questions" />
-          <div className="mx-auto grid max-w-3xl gap-4">
-            {[
-              ["Do I need previous experience?", "Some paths start from fundamentals, while backend and internships are better for students with basics."],
-              ["Are projects included?", "Yes. Every track includes practical project work and feedback."],
-              ["Can companies request private training?", "Yes. Mina Tech Soft can prepare custom technical training for teams or student groups."]
-            ].map(([question, answer]) => (
-              <details key={question} className="glass rounded-2xl p-5">
-                <summary className="cursor-pointer font-semibold text-white">{question}</summary>
-                <p className="mt-4 text-sm leading-7 text-slate-400">{answer}</p>
-              </details>
             ))}
           </div>
         </div>

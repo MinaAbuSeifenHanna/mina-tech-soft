@@ -124,18 +124,6 @@ export const services = [
 
 export const projects = [
   {
-    title: "PMS System",
-    category: "Systems",
-    description: "Enterprise management platform for a German company with operational modules, dashboards, and secure workflows.",
-    technologies: ["Laravel", "React", "MySQL", "REST API"],
-    features: ["Role permissions", "Reports", "Workflow automation"],
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80",
-    live: "",
-    github: "",
-    accent: "from-cyan-400 to-blue-600"
-  },
-  {
     title: "World Spa Hurghada",
     category: "Web",
     description: "Premium spa website experience for bookings, services, local discovery, and brand presentation.",
@@ -306,8 +294,7 @@ export const aboutTimeline = [
   "Participated in programming workshops for students in the My Precious Daughter project funded by Coptic Orphans",
   "Senior Backend Developer",
   "Flutter Developer at Tech Gear Solutions",
-  "Founder of Tech Spot for Training & Courses",
-  "Currently working on PMS project for a German company"
+  "Founder of Tech Spot for Training & Courses"
 ];
 
 export const expertiseCards = [

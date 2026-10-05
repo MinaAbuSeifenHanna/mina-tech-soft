@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
-  --grid-color: rgba(255, 255, 255, 0.055);
+  color-scheme: light;
+  --grid-color: rgba(15, 23, 42, 0.04);
 }
 
 * {
@@ -13,13 +13,15 @@
 
 html {
   scroll-behavior: smooth;
+  background-color: #ffffff;
 }
 
 body {
   min-height: 100vh;
   overflow-x: hidden;
-  background: #050816;
-  color: #f8fbff;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 body::before {
@@ -30,8 +32,8 @@ body::before {
   background:
     linear-gradient(var(--grid-color) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
-  background-size: 72px 72px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.55), transparent 78%);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), transparent 85%);
   z-index: -2;
 }
 
@@ -41,25 +43,32 @@ body::after {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at top left, rgba(25, 213, 255, 0.16), transparent 42%),
-    radial-gradient(ellipse at bottom right, rgba(21, 88, 255, 0.17), transparent 45%);
+    radial-gradient(ellipse at top left, rgba(25, 207, 252, 0.07), transparent 50%),
+    radial-gradient(ellipse at bottom right, rgba(25, 207, 252, 0.05), transparent 50%);
   z-index: -3;
 }
 
 ::selection {
-  background: rgba(25, 213, 255, 0.32);
+  background: rgba(25, 207, 252, 0.25);
+  color: #0f172a;
 }
 
 .container-shell {
-  width: min(1160px, calc(100% - 32px));
+  width: min(1200px, calc(100% - 32px));
   margin-inline: auto;
 }
 
+@media (max-width: 640px) {
+  .container-shell {
+    width: calc(100% - 24px);
+  }
+}
+
 .glass {
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: linear-gradient(145deg, rgba(12, 24, 49, 0.76), rgba(7, 12, 28, 0.52));
-  backdrop-filter: blur(18px);
-  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.04);
 }
 
 .gradient-border {
@@ -72,7 +81,7 @@ body::after {
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(135deg, rgba(25, 213, 255, 0.8), rgba(21, 88, 255, 0.25), rgba(84, 245, 182, 0.45));
+  background: linear-gradient(135deg, rgba(25, 207, 252, 0.8), rgba(226, 232, 240, 0.6));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
@@ -83,26 +92,25 @@ body::after {
   text-wrap: balance;
 }
 
-.noise {
-  background-image:
-    linear-gradient(120deg, rgba(25, 213, 255, 0.12), transparent 36%, rgba(84, 245, 182, 0.08)),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent);
-}
-
 .cursor-dot {
   pointer-events: none;
   position: fixed;
   z-index: 80;
   width: 18px;
   height: 18px;
-  border: 1px solid rgba(25, 213, 255, 0.75);
+  border: 2px solid rgba(25, 207, 252, 0.9);
   border-radius: 50%;
   transform: translate(-50%, -50%);
-  box-shadow: 0 0 24px rgba(25, 213, 255, 0.35);
+  box-shadow: 0 0 16px rgba(25, 207, 252, 0.4);
 }
 
 @media (max-width: 768px) {
   .cursor-dot {
     display: none;
   }
+}
+
+/* RTL styles adjustments */
+[dir="rtl"] {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 }

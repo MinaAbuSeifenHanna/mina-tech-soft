@@ -74,7 +74,7 @@ export default function PlatformDashboard() {
                 <p className="text-sm text-slate-400 mb-6 line-clamp-2">{course.description}</p>
                 
                 <Link
-                  href={`/platform/course/${course.id}`}
+                  href={`/platform/course?id=${course.id}`}
                   className="mt-auto flex justify-center items-center gap-2 w-full bg-cyanGlow/10 text-cyanGlow font-semibold py-3 rounded-xl hover:bg-cyanGlow hover:text-ink transition-colors"
                 >
                   <PlayCircle className="h-4 w-4" /> Continue Learning

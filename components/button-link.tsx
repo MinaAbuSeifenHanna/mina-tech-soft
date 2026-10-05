@@ -12,16 +12,16 @@ export function ButtonLink({
 }) {
   const classes =
     variant === "primary"
-      ? "bg-cyanGlow text-ink shadow-glow hover:bg-white"
-      : "border border-white/15 bg-white/5 text-white hover:border-cyanGlow/70 hover:bg-cyanGlow/10";
+      ? "bg-[#19CFFC] text-slate-950 shadow-glow hover:bg-[#0fbbe5] hover:shadow-card-hover"
+      : "border border-slate-200 bg-white text-slate-800 hover:border-[#19CFFC] hover:bg-[#19CFFC]/10";
 
   return (
     <Link
       href={href}
-      className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold transition ${classes}`}
+      className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-bold transition-all duration-300 ${classes}`}
     >
-      {children}
-      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      <span>{children}</span>
+      <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
     </Link>
   );
 }

@@ -9,13 +9,13 @@ export function TechStack() {
       {techStack.map((tech) => (
         <motion.div
           key={tech}
-          whileHover={{ y: -6, scale: 1.02 }}
+          whileHover={{ y: -4, scale: 1.01 }}
           transition={{ type: "spring", stiffness: 260, damping: 18 }}
-          className="glass rounded-2xl p-5 text-center text-sm font-semibold text-slate-100"
+          className="rounded-2xl border border-slate-200 bg-white p-5 text-center shadow-card hover:border-[#19CFFC]/50 hover:shadow-card-hover"
         >
-          <span className="mx-auto mb-3 block h-1.5 w-12 rounded-full bg-cyanGlow/70" />
-          {tech}
-          <span className="mt-3 block text-xs font-normal text-slate-500">Production-ready</span>
+          <span className="mx-auto mb-3 block h-1.5 w-10 rounded-full bg-[#19CFFC]" />
+          <span className="text-base font-bold text-slate-900">{tech}</span>
+          <span className="mt-2 block text-xs font-medium text-slate-500">Production-ready</span>
         </motion.div>
       ))}
     </div>
